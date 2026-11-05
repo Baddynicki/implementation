@@ -1,0 +1,12 @@
+pyproject.toml
+src/slm_legal_bench/__init__.py
+src/slm_legal_bench/aila_loader.py
+src/slm_legal_bench/config.py
+src/slm_legal_bench/embeddings.py
+src/slm_legal_bench/ingestion.py
+src/slm_legal_bench/schemas.py
+src/slm_legal_bench/vectorstore.py
+src/slm_legal_bench.egg-info/PKG-INFO
+src/slm_legal_bench.egg-info/SOURCES.txt
+src/slm_legal_bench.egg-info/dependency_links.txt
+src/slm_legal_bench.egg-info/top_level.txt
